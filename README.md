@@ -3,8 +3,8 @@
 <p align="center"><strong>一次框选，截取画面、提取文字，或录下整个操作过程。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ibi6/QuickClip/releases/download/v2.1.0/QuickClip-2.1.0-win-x64.zip"><strong>下载 Windows x64</strong></a>　·　
-  <a href="https://github.com/ibi6/QuickClip/releases/download/v2.1.0/QuickClip-2.1.0-win-arm64.zip">下载 ARM64</a>　·　
+  <a href="https://github.com/ibi6/QuickClip/releases/download/v2.1.0/QuickClip-2.1.0-win-x64.zip"><strong>下载 x64</strong></a> · 
+  <a href="https://github.com/ibi6/QuickClip/releases/download/v2.1.0/QuickClip-2.1.0-win-arm64.zip">下载 ARM64</a> · 
   <a href="https://github.com/ibi6/QuickClip/releases">所有版本</a>
 </p>
 
@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <a href="preview/home-dark.png">查看深色工作面板</a>　·　
+  <a href="preview/home-dark.png">查看深色工作面板</a> · 
   <a href="preview/video-light.png">查看浅色录屏设置</a>
 </p>
 
