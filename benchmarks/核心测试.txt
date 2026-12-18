@@ -1,0 +1,194 @@
+﻿=== RUN   TestGitHubAddress
+--- PASS: TestGitHubAddress (0.00s)
+=== RUN   TestSettingMigrationAndSave
+--- PASS: TestSettingMigrationAndSave (0.00s)
+=== RUN   TestCenterLayoutAndSearch
+--- PASS: TestCenterLayoutAndSearch (0.94s)
+=== RUN   TestSettingsPresets
+--- PASS: TestSettingsPresets (0.00s)
+=== RUN   TestLeanStorage
+--- PASS: TestLeanStorage (0.00s)
+=== RUN   TestSampleProjectIsLocal
+--- PASS: TestSampleProjectIsLocal (0.01s)
+=== RUN   TestNV12Exact
+--- PASS: TestNV12Exact (0.02s)
+=== RUN   TestHistoryDedupAndPins
+--- PASS: TestHistoryDedupAndPins (0.00s)
+=== RUN   TestHistoryLimit
+--- PASS: TestHistoryLimit (0.01s)
+=== RUN   TestHistoryByteLimit
+--- PASS: TestHistoryByteLimit (0.22s)
+=== RUN   TestImageIdentityAndSearch
+--- PASS: TestImageIdentityAndSearch (0.00s)
+=== RUN   TestUnicodeAndFileDrop
+--- PASS: TestUnicodeAndFileDrop (0.00s)
+=== RUN   TestDIBRoundTrip
+--- PASS: TestDIBRoundTrip (0.02s)
+=== RUN   TestDIB24TopDown
+--- PASS: TestDIB24TopDown (0.00s)
+=== RUN   TestDIBBitFields
+--- PASS: TestDIBBitFields (0.00s)
+=== RUN   TestInvalidBitmap
+--- PASS: TestInvalidBitmap (0.00s)
+=== RUN   TestSelection
+--- PASS: TestSelection (0.00s)
+=== RUN   TestMarkupUndo
+--- PASS: TestMarkupUndo (0.00s)
+=== RUN   TestPreviewMatchesExport
+--- PASS: TestPreviewMatchesExport (0.00s)
+=== RUN   TestPanelAndToolbar
+--- PASS: TestPanelAndToolbar (0.07s)
+=== RUN   TestWideBlocks
+--- PASS: TestWideBlocks (0.03s)
+=== RUN   TestBatchOrderingPreview
+--- PASS: TestBatchOrderingPreview (0.03s)
+=== RUN   TestStreamedScroll
+--- PASS: TestStreamedScroll (0.49s)
+=== RUN   TestScrollNoiseAndPadding
+--- PASS: TestScrollNoiseAndPadding (0.00s)
+=== RUN   TestLessonSampleParity
+--- PASS: TestLessonSampleParity (0.26s)
+=== RUN   TestAVISeekCut
+--- PASS: TestAVISeekCut (0.17s)
+=== RUN   TestSaveAndReplacePNG
+--- PASS: TestSaveAndReplacePNG (0.01s)
+=== RUN   TestOCRGrayscale
+--- PASS: TestOCRGrayscale (0.00s)
+=== RUN   TestOCRProcess
+    extra_test.go:90: zh false 截图提取文字
+        会议时间 10:30
+    extra_test.go:90: zh true 截图提取文字
+        会议时间 10:30
+    extra_test.go:90: en false QuickClip 2026
+        Hello world
+    extra_test.go:90: en true QuickClip 2026
+        Hello world
+--- PASS: TestOCRProcess (7.42s)
+=== RUN   TestToolbarAndOCRButtons
+--- PASS: TestToolbarAndOCRButtons (0.02s)
+=== RUN   TestBandsAndPackedRows
+--- PASS: TestBandsAndPackedRows (0.09s)
+=== RUN   TestMakeIcon
+    icon_test.go:13: opt-in resource generation
+--- SKIP: TestMakeIcon (0.00s)
+=== RUN   TestLessonControls
+--- PASS: TestLessonControls (0.00s)
+=== RUN   TestLessonDetection
+--- PASS: TestLessonDetection (0.08s)
+=== RUN   TestLessonPointer
+--- PASS: TestLessonPointer (0.02s)
+=== RUN   TestLessonMix
+--- PASS: TestLessonMix (0.00s)
+=== RUN   TestLessonBoundaries
+--- PASS: TestLessonBoundaries (0.01s)
+=== RUN   TestLessonFile
+    lesson_test.go:244: 20.0s to 11.2s, two cuts, 168 frames, markers at 4.6s / 8.4s
+--- PASS: TestLessonFile (0.32s)
+=== RUN   TestLessonSafeExport
+--- PASS: TestLessonSafeExport (0.00s)
+=== RUN   TestMovieGeometry
+--- PASS: TestMovieGeometry (0.00s)
+=== RUN   TestMoviePause
+--- PASS: TestMoviePause (0.00s)
+=== RUN   TestNV12
+--- PASS: TestNV12 (0.00s)
+=== RUN   TestPCMConversion
+--- PASS: TestPCMConversion (0.00s)
+=== RUN   TestMovieFile
+--- PASS: TestMovieFile (0.08s)
+=== RUN   TestMovieControls
+--- PASS: TestMovieControls (0.05s)
+=== RUN   TestPackedPNG
+--- PASS: TestPackedPNG (0.02s)
+=== RUN   TestCompressedPNGAndFailure
+--- PASS: TestCompressedPNGAndFailure (0.05s)
+=== RUN   TestPanelBandParity
+--- PASS: TestPanelBandParity (0.46s)
+=== RUN   TestToolsAndPeek
+--- PASS: TestToolsAndPeek (0.00s)
+=== RUN   TestPixelTails
+--- PASS: TestPixelTails (0.00s)
+=== RUN   TestColdImage
+--- PASS: TestColdImage (0.18s)
+=== RUN   TestImageHistoryHeap
+    quality16_test.go:259: 4 x 3840x2160 | retained Go heap delta, GC before measurement: 94.94 -> 41.69 MiB | payload incl. thumbnails and block descriptors: 94.92 -> 40.90 MiB
+--- PASS: TestImageHistoryHeap (0.41s)
+=== RUN   TestCircleBoundary
+--- PASS: TestCircleBoundary (0.00s)
+=== RUN   TestChordOrdersAndRoutes
+--- PASS: TestChordOrdersAndRoutes (0.00s)
+=== RUN   TestChordExclusions
+--- PASS: TestChordExclusions (0.00s)
+=== RUN   TestReservedShortcuts
+--- PASS: TestReservedShortcuts (0.00s)
+=== RUN   TestShortcutPreferences
+--- PASS: TestShortcutPreferences (0.00s)
+=== RUN   TestPartialRepaintMatchesFull
+--- PASS: TestPartialRepaintMatchesFull (0.04s)
+=== RUN   TestNativeCropAndMarkup
+--- PASS: TestNativeCropAndMarkup (0.00s)
+=== RUN   TestPackedImagesAndDedup
+--- PASS: TestPackedImagesAndDedup (0.00s)
+=== RUN   TestPackedDIBTopDown
+--- PASS: TestPackedDIBTopDown (0.00s)
+=== RUN   TestLongSearchAndMalformedWideText
+--- PASS: TestLongSearchAndMalformedWideText (0.00s)
+=== RUN   TestInPlacePanelTransfer
+--- PASS: TestInPlacePanelTransfer (0.01s)
+=== RUN   TestWheelResolutionAndLimits
+--- PASS: TestWheelResolutionAndLimits (0.00s)
+=== RUN   TestHistoryScrollRepaint
+--- PASS: TestHistoryScrollRepaint (0.16s)
+=== RUN   TestWorkspaceLaunchAndCompactSidebar
+--- PASS: TestWorkspaceLaunchAndCompactSidebar (0.02s)
+=== RUN   TestCenterScrollCoordinates
+--- PASS: TestCenterScrollCoordinates (0.03s)
+=== RUN   TestPasteRequest
+--- PASS: TestPasteRequest (0.00s)
+=== RUN   TestBatchSelection
+--- PASS: TestBatchSelection (0.00s)
+=== RUN   TestBatchLimitAndHit
+--- PASS: TestBatchLimitAndHit (0.02s)
+=== RUN   TestBatchPaint
+--- PASS: TestBatchPaint (0.03s)
+=== RUN   TestPartialDelay
+--- PASS: TestPartialDelay (0.44s)
+=== RUN   TestSearchBoundaries
+--- PASS: TestSearchBoundaries (0.03s)
+=== RUN   TestReadWideSizes
+--- PASS: TestReadWideSizes (0.00s)
+=== RUN   TestStaticAVICache
+--- PASS: TestStaticAVICache (0.02s)
+=== RUN   TestScrollStitch
+--- PASS: TestScrollStitch (0.23s)
+=== RUN   TestScrollRejectsAmbiguity
+--- PASS: TestScrollRejectsAmbiguity (0.00s)
+=== RUN   TestLiveBoard
+--- PASS: TestLiveBoard (0.01s)
+=== RUN   TestHistoryIndexAndCategories
+--- PASS: TestHistoryIndexAndCategories (0.00s)
+=== RUN   TestReadableBadges
+--- PASS: TestReadableBadges (0.00s)
+=== RUN   FuzzDIB
+=== RUN   FuzzDIB/seed#0
+=== RUN   FuzzDIB/seed#1
+=== RUN   FuzzDIB/seed#2
+--- PASS: FuzzDIB (0.00s)
+    --- PASS: FuzzDIB/seed#0 (0.00s)
+    --- PASS: FuzzDIB/seed#1 (0.00s)
+    --- PASS: FuzzDIB/seed#2 (0.00s)
+=== RUN   FuzzClipboardUTF16
+=== RUN   FuzzClipboardUTF16/seed#0
+=== RUN   FuzzClipboardUTF16/seed#1
+=== RUN   FuzzClipboardUTF16/seed#2
+=== RUN   FuzzClipboardUTF16/seed#3
+=== RUN   FuzzClipboardUTF16/seed#4
+--- PASS: FuzzClipboardUTF16 (0.00s)
+    --- PASS: FuzzClipboardUTF16/seed#0 (0.00s)
+    --- PASS: FuzzClipboardUTF16/seed#1 (0.00s)
+    --- PASS: FuzzClipboardUTF16/seed#2 (0.00s)
+    --- PASS: FuzzClipboardUTF16/seed#3 (0.00s)
+    --- PASS: FuzzClipboardUTF16/seed#4 (0.00s)
+PASS
+coverage: 88.6% of statements
+ok  	quickclip	12.553s	coverage: 88.6% of statements

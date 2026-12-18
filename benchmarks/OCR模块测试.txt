@@ -1,0 +1,6 @@
+﻿=== RUN   TestEmbeddedModelStream
+--- PASS: TestEmbeddedModelStream (0.11s)
+=== RUN   TestRejectNonImages
+--- PASS: TestRejectNonImages (0.00s)
+PASS
+ok  	quickclip-ocr	0.128s

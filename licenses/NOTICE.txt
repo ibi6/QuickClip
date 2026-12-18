@@ -1,0 +1,44 @@
+QuickClip 2.1.0  |  Third-party components
+
+The Windows executables include the Go runtime and standard library.
+See src/GO-LICENSE.txt for the Go license.
+
+QuickClipOCR includes Tesseract OCR (https://github.com/tesseract-ocr/tesseract)
+and the chi_sim and eng models from Tesseract training data. Apache 2.0
+license text is included in Apache-2.0.txt. See also Tesseract.txt.
+The included OCR WebAssembly binary is the release build distributed with
+github.com/danlock/gogosseract v0.0.11-0ad3421, based on the Danlock and
+Robert Knight tesseract-wasm projects. Supporting library notices include
+Leptonica.txt, libpng.txt and zlib.txt.
+
+The worker's Go modules and their licenses are included under src/ocr/vendor.
+See src/ocr/vendor/modules.txt for exact versions. The error compatibility
+module in src/ocr/compat is an independent standard-library implementation.
+The WebAssembly debug build is omitted.
+
+The two gzip model files are distributed through the @tesseract.js-data
+chi_sim and eng packages v1.0.0, folder 4.0.0_best_int.
+https://github.com/naptha/tessdata
+MIT License
+Copyright (c) Balearica, jeromewu and Tesseract.js contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+QuickClip includes github.com/golang/snappy v1.0.0 for lossless image storage in RAM.
+See Snappy.txt and src/vendor/github.com/golang/snappy/LICENSE.

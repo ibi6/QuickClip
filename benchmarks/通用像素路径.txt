@@ -1,0 +1,50 @@
+﻿=== RUN   TestLeanStorage
+--- PASS: TestLeanStorage (0.00s)
+=== RUN   TestNV12Exact
+--- PASS: TestNV12Exact (0.01s)
+=== RUN   TestDIBRoundTrip
+--- PASS: TestDIBRoundTrip (0.01s)
+=== RUN   TestDIB24TopDown
+--- PASS: TestDIB24TopDown (0.00s)
+=== RUN   TestDIBBitFields
+--- PASS: TestDIBBitFields (0.00s)
+=== RUN   TestWideBlocks
+--- PASS: TestWideBlocks (0.01s)
+=== RUN   TestBatchOrderingPreview
+--- PASS: TestBatchOrderingPreview (0.02s)
+=== RUN   TestStreamedScroll
+--- PASS: TestStreamedScroll (0.21s)
+=== RUN   TestScrollNoiseAndPadding
+--- PASS: TestScrollNoiseAndPadding (0.00s)
+=== RUN   TestLessonSampleParity
+--- PASS: TestLessonSampleParity (0.21s)
+=== RUN   TestAVISeekCut
+--- PASS: TestAVISeekCut (0.09s)
+=== RUN   TestNV12
+--- PASS: TestNV12 (0.00s)
+=== RUN   TestPackedPNG
+--- PASS: TestPackedPNG (0.02s)
+=== RUN   TestPanelBandParity
+--- PASS: TestPanelBandParity (1.11s)
+=== RUN   TestPixelTails
+--- PASS: TestPixelTails (0.00s)
+=== RUN   TestColdImage
+--- PASS: TestColdImage (0.11s)
+=== RUN   TestCircleBoundary
+--- PASS: TestCircleBoundary (0.00s)
+=== RUN   TestNativeCropAndMarkup
+--- PASS: TestNativeCropAndMarkup (0.00s)
+=== RUN   TestPackedImagesAndDedup
+--- PASS: TestPackedImagesAndDedup (0.01s)
+=== RUN   TestPackedDIBTopDown
+--- PASS: TestPackedDIBTopDown (0.00s)
+=== RUN   TestWheelResolutionAndLimits
+--- PASS: TestWheelResolutionAndLimits (0.00s)
+=== RUN   TestHistoryScrollRepaint
+--- PASS: TestHistoryScrollRepaint (0.24s)
+=== RUN   TestWorkspaceLaunchAndCompactSidebar
+--- PASS: TestWorkspaceLaunchAndCompactSidebar (0.01s)
+=== RUN   TestCenterScrollCoordinates
+--- PASS: TestCenterScrollCoordinates (0.02s)
+PASS
+ok  	quickclip	2.136s

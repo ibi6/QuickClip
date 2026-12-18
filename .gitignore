@@ -1,0 +1,12 @@
+*.exe
+*.zip
+*.log
+*.ini
+*.tmp
+.env*
+dist/
+/release/
+/SHA256.txt
+/preview/*
+!/preview/浅色截图工具栏.png
+**/vendor/**/.gitmodules

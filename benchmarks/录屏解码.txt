@@ -1,0 +1,6 @@
+﻿seek.avi   mjpeg 640x480   frames=6   fps=15/1   samples per channel=19200
+still.avi   mjpeg 128x72   frames=15   fps=15/1   samples per channel=0
+demo.avi   mjpeg 160x90   frames=300   fps=15/1   samples per channel=960000
+demo-精剪.avi   mjpeg 160x90   frames=168   fps=15/1   samples per channel=537600
+stereo.avi   mjpeg 320x180   frames=30   fps=15/1   samples per channel=96000
+silent.avi   mjpeg 320x180   frames=30   fps=15/1   samples per channel=0
