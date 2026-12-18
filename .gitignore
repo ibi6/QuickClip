@@ -9,4 +9,6 @@ dist/
 /SHA256.txt
 /preview/*
 !/preview/浅色截图工具栏.png
+!/preview/*-light.png
+!/preview/*-dark.png
 **/vendor/**/.gitmodules

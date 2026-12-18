@@ -1,18 +1,21 @@
-# QuickClip 轻贴
+<h1 align="center">QuickClip 轻贴</h1>
 
-**一次框选，截取画面、提取文字，或录下整个操作过程。**
+<p align="center"><strong>一次框选，截取画面、提取文字，或录下整个操作过程。</strong></p>
 
-轻贴是一款为 Windows 10 / 11 设计的原生桌面工具。写文档时，把参考图贴在手边，离线提取图中的中英文，再将多段摘录按顺序合并粘贴。制作教程时，从同一选区直接开始录屏，标记关键步骤，自动剪去长停顿，同时保留原片。
+<p align="center">
+  <a href="https://github.com/ibi6/QuickClip/releases/download/v2.1.0/QuickClip-2.1.0-win-x64.zip"><strong>下载 Windows x64</strong></a>　·　
+  <a href="https://github.com/ibi6/QuickClip/releases/download/v2.1.0/QuickClip-2.1.0-win-arm64.zip">下载 ARM64</a>　·　
+  <a href="https://github.com/ibi6/QuickClip/releases">所有版本</a>
+</p>
 
-**[下载 Windows x64](https://github.com/ibi6/QuickClip/releases/download/v2.1.0/QuickClip-2.1.0-win-x64.zip)** · [下载 Windows ARM64](https://github.com/ibi6/QuickClip/releases/download/v2.1.0/QuickClip-2.1.0-win-arm64.zip) · [所有版本与校验值](https://github.com/ibi6/QuickClip/releases)
-
-免安装，解压后双击 `QuickClip.exe` 即可使用。大多数 Intel 和 AMD 电脑选择 **x64**，搭载骁龙等 ARM 处理器的 Windows 电脑选择 **ARM64**。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="preview/capture-dark.png">
+  <img src="preview/capture-light.png" width="100%" alt="轻贴区域截图，选区外的工具箱变暗，选区下方显示标注、文字识别、录屏和复制工具">
+</picture>
 
 ## 从一块选区开始
 
-按 **Win + Shift + S** 或 **PrtSc**，桌面随即暗下。拖动鼠标，只有选区恢复原亮度。松开后，可在浮动工具栏上标注、识别文字或切换到录屏。按 **Enter** 复制，按 **Esc** 取消。
-
-![截图工具栏示意](preview/浅色截图工具栏.png)
+按 **Win + Shift + S** 或 **PrtSc**，桌面随即暗下。拖动鼠标，只有选区恢复原亮度。松开后就能标注、提取文字或开始录屏。按 **Enter** 复制，按 **Esc** 取消。
 
 | 操作 | 快捷键 |
 | --- | --- |
@@ -21,13 +24,39 @@
 | 切换到区域录屏 | R |
 | 保存截图 | Ctrl + S |
 
-## 整理摘录与录制讲解
+## 工作面板与录屏设置
+
+在工作面板切换日常使用、教学演示等方案，或单独调整帧率、鼠标效果和自动剪辑的停顿时长。
+
+<p align="center">
+  <a href="preview/home-light.png"><img width="49%" src="preview/home-light.png" alt="浅色工作面板，展示四种使用方案和常用工具"></a>
+  <a href="preview/video-dark.png"><img width="49%" src="preview/video-dark.png" alt="深色录屏与剪辑设置，展示帧率、点击高亮和停顿阈值"></a>
+</p>
+
+<p align="center">
+  <a href="preview/home-dark.png">查看深色工作面板</a>　·　
+  <a href="preview/video-light.png">查看浅色录屏设置</a>
+</p>
+
+## 录制一段教学演示
+
+按 **Ctrl + Alt + R** 选择录屏区域，切换到教学录屏。录制前可以分别开启麦克风和系统声音，选择点击高亮，并设置自动剪去多长的停顿。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="preview/lesson-dark.png">
+  <img src="preview/lesson-light.png" width="100%" alt="教学录屏控制条，已开启麦克风、点击高亮和五秒停顿自动剪辑">
+</picture>
+
+录制时按 **Ctrl + Alt + M** 标记重点，按 **Ctrl + Alt + P** 暂停或继续。再次按 **Ctrl + Alt + R** 停止录制。自动剪辑会保留原片。
+
+## 整理摘录与口述
 
 - **合并粘贴**　按 Win + V 打开历史，按住 Ctrl 依次点选多段文字，再按 Enter 一次粘贴。
-- **区域录屏**　按 Ctrl + Alt + R 选择录制区域或停止录制，按 Ctrl + Alt + P 暂停或继续。
 - **实时语音转文字**　通过麦克风口述，随说随记。此功能调用 Windows PowerShell 和 System.Speech，需要麦克风权限及对应语言的识别引擎。
 
 ## 使用与隐私
+
+轻贴适用于 Windows 10 / 11，解压后双击 `QuickClip.exe` 即可使用。大多数 Intel 和 AMD 电脑选择 **x64**，搭载骁龙等 ARM 处理器的 Windows 电脑选择 **ARM64**。
 
 中英文 OCR 模型随包提供，可离线使用。请将 `QuickClipOCR.exe` 与主程序保留在同一目录。升级前先保存需要的历史记录，再从托盘退出旧版。
 
